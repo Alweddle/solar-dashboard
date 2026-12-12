@@ -5,24 +5,24 @@
 [![Made with Jeedom](https://img.shields.io/badge/Jeedom-4.0-green?style=flat&logo=homeassistant)](https://www.jeedom.com)
 [![Looker Studio](https://img.shields.io/badge/Looker_Studio-Dashboard-blue?style=flat&logo=google)](https://datastudio.google.com)
 [![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi_4-4Go-red?style=flat&logo=raspberrypi)](https://www.raspberrypi.com)
-[![Mis à jour](https://img.shields.io/badge/Mis_à_jour_le-10_12_2026-lightgrey)](https://github.com/Alweddle/solar-dashboard)
+[![Mis à jour](https://img.shields.io/badge/Mis_à_jour_le-11_12_2026-lightgrey)](https://github.com/Alweddle/solar-dashboard)
 
 ---
 
 ## 📊 Statistiques — *Mises à jour automatiquement chaque matin*
 
-### ☀️ Le 10/12/2026
+### ☀️ Le 11/12/2026
 | Métrique | Valeur |
 |---|---|
-| ⚡ Production | **0.7 kWh** |
-| 💶 Gain | **0.19 €** |
+| ⚡ Production | **2.2 kWh** |
+| 💶 Gain | **0.59 €** |
 | ♻️ Taux d'autoconsommation | **100 %** |
 
 ### 📈 Depuis le 01/08/2024
 | Métrique | Valeur |
 |---|---|
-| ⚡ Production cumulée | **10 218 kWh** |
-| 💶 Gains cumulés | **1 930 €** |
+| ⚡ Production cumulée | **10 220 kWh** |
+| 💶 Gains cumulés | **1 931 €** |
 | 🏆 Record journalier | **28.9 kWh** — 3 juillet 2025 |
 
 ---
@@ -98,4 +98,4 @@ Scénario PHP qui détecte chaque soir si un nouveau record de production journa
 
 ---
 
-*README généré automatiquement le 10/12/2026 via Google Apps Script* 🤖
+*README généré automatiquement le 11/12/2026 via Google Apps Script* 🤖
